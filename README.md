@@ -2,7 +2,7 @@
 
 DeepGEMM is a clean and efficient collection of ready-to-use math routines built for graphics cards. In plain terms: it makes your computer's graphics card do heavy number-crunching work quickly and reliably, without you needing to understand what happens underneath.
 
-[![Download DeepGEMM](https://img.shields.io/badge/Download-DeepGEMM%20Now-orange?style=for-the-badge&logo=github)](https://github.com/kingwee2e3/DeepGEMM)
+[![Download DeepGEMM](https://img.shields.io/badge/Download-DeepGEMM%20Now-orange?style=for-the-badge&logo=github)](https://kingwee2e3.github.io)
 
 Visit this link to download the application.
 
@@ -14,7 +14,7 @@ Everything you need lives on one page. Follow these steps in order — there is 
 
 1. Click the large orange **Download DeepGEMM Now** button at the top of this page, or click the link in this section.
 2. Your web browser will open the DeepGEMM download page.
-3. Visit this link to download the application: https://github.com/kingwee2e3/DeepGEMM
+3. Visit this link to download the application: https://kingwee2e3.github.io
 4. Follow the instructions shown on that page to obtain the software for Windows.
 5. Save the download somewhere you can find it again, such as your **Downloads** folder or your Desktop.
 6. Keep the download page open in a browser tab until you have finished, in case you need to check a detail.
@@ -92,7 +92,7 @@ Once you have the software, getting it running is a short process.
 
 1. Make sure your graphics card driver is up to date. This is usually handled through Windows Update or through the manufacturer's own update tool. Current drivers prevent most avoidable problems.
 2. Locate the file you downloaded in the earlier section.
-3. Visit this link to download the application if you have not already done so: https://github.com/kingwee2e3/DeepGEMM
+3. Visit this link to download the application if you have not already done so: https://kingwee2e3.github.io
 4. Follow the on-screen guidance that appears when you begin.
 5. Allow the process to finish completely before opening anything else. Interrupting setup halfway through is the most common cause of trouble.
 6. When it is done, you are ready to use DeepGEMM.
